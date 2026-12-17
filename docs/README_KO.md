@@ -3,9 +3,9 @@
 ---
 
 <div align="center">
-  <img src="/assets/kernelsu_next.png" width="96" alt="KernelSU Next Logo">
+  <img src="/assets/kernelsu_next.png" width="96" alt="DPICHANGER Logo">
 
-  <h2>KernelSU Next</h2>
+  <h2>DPICHANGER</h2>
   <p><strong>Android 기기를 위한 커널 기반 루트 솔루션입니다.</strong></p>
 
   <p>
@@ -46,7 +46,7 @@
 
 ## ✅ 호환성
 
-KernelSU Next는 **4.4부터 6.18까지**의 Android 커널을 지원합니다.
+DPICHANGER는 **4.4부터 6.18까지**의 Android 커널을 지원합니다.
 
 | 커널 버전 | 지원 노트 |
 |----------------------|-------------------------------------------------------------------------|
@@ -57,7 +57,7 @@ KernelSU Next는 **4.4부터 6.18까지**의 Android 커널을 지원합니다.
 **지원 아키텍처:** `arm64-v8a` 및 `x86_64`
 
 > [!CAUTION]
-> 최근 커널 버전은 KernelSU Next가 실패하고 `x86_64`에서 커널 패닉을 유발할 수 있는 호환성 문제를 도입했습니다! 자세한 내용은 웹사이트를 확인하세요!
+> 최근 커널 버전은 DPICHANGER가 실패하고 `x86_64`에서 커널 패닉을 유발할 수 있는 호환성 문제를 도입했습니다! 자세한 내용은 웹사이트를 확인하세요!
 
 ---
 
@@ -98,7 +98,7 @@ KernelSU Next는 **4.4부터 6.18까지**의 Android 커널을 지원합니다.
 - [Magisk](https://github.com/topjohnwu/Magisk) – 핵심 루트 구현
 - [Genuine](https://github.com/brevent/genuine/) – APK v2 서명 검증
 - [Diamorphine](https://github.com/m0nad/Diamorphine) – Rootkit 기법
-- [KernelSU](https://github.com/tiann/KernelSU) – KernelSU Next를 가능하게 한 원본 기반
+- [KernelSU](https://github.com/tiann/KernelSU) – DPICHANGER를 가능하게 한 원본 기반
 - [Susfs4ksu](https://gitlab.com/simonpunk/susfs4ksu) – KernelSU용 커널 수준 루트 은폐 확장
 - [Susfs4ksu-lkm](https://github.com/inforcqb/susfs4ksu-lkm) – 로드 가능한 커널 모듈로 포팅된 SUSFS
 

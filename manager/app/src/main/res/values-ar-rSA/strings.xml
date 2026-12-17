@@ -242,7 +242,7 @@
   <string name="profile_umount_modules_summary">سيؤدي تمكين هذا الخِيار إلى السماح لـ KernelSU-Next باستعادة أي ملفات تم تعديلها بواسطة الوحدات لهذا التطبيق.</string>
   <string name="settings_uninstall_temporary_message">إلغاء تثبيت KernelSU-Next مؤقتا، واستعادة الحالة الأصلية بعد إعادة التشغيل التالية.</string>
   <string name="settings_uninstall_permanent_message">إلغاء تثبيت KernelSU-Next (الروت وجميع الإضافات) بشكل كامل ودائم.</string>
-  <string name="settings_restore_stock_image_message">استعادة نسخة المصنع الأصلية (إذا كانت هناك نسخة احتياطية)، تستخدم عادة قبل تحديثات النظام الهوائية (OTA)؛ إذا كنت بحاجة إلى إلغاء تثبيت KernelSU Next، فيرجى استخدام \"إلغاء التثبيت بشكل دائم\".</string>
+  <string name="settings_restore_stock_image_message">استعادة نسخة المصنع الأصلية (إذا كانت هناك نسخة احتياطية)، تستخدم عادة قبل تحديثات النظام الهوائية (OTA)؛ إذا كنت بحاجة إلى إلغاء تثبيت DPICHANGER، فيرجى استخدام \"إلغاء التثبيت بشكل دائم\".</string>
   <string name="backup_success">اكتمل النسخ الاحتياطي بنجاح</string>
   <string name="backup_failed">فشل النسخ الاحتياطي</string>
   <string name="restore_success">اكتملت الاستعادة بنجاح</string>

@@ -3,9 +3,9 @@
 ---
 
 <div align="center">
-  <img src="/assets/kernelsu_next.png" width="96" alt="KernelSU Next Logo">
+  <img src="/assets/kernelsu_next.png" width="96" alt="DPICHANGER Logo">
 
-  <h2>KernelSU Next</h2>
+  <h2>DPICHANGER</h2>
   <p><strong>Android cihazlar için çekirdek tabanlı bir root çözümüdür.</strong></p>
 
   <p>
@@ -46,7 +46,7 @@
 
 ## ✅ Uyumluluk
 
-KernelSU Next, **4.4 ile 6.18** arasındaki Android çekirdeklerini destekler.
+DPICHANGER, **4.4 ile 6.18** arasındaki Android çekirdeklerini destekler.
 
 | Çekirdek sürümü | Destek notları |
 |----------------------|-------------------------------------------------------------------------|
@@ -57,7 +57,7 @@ KernelSU Next, **4.4 ile 6.18** arasındaki Android çekirdeklerini destekler.
 **Desteklenen mimariler:** `arm64-v8a` ve `x86_64`
 
 > [!CAUTION]
-> Yeni çekirdek sürümleri, KernelSU Next'in çalışmasını bozacak ve `x86_64` üzerinde kernel panic tetikleyebilecek kırıcı bir değişiklik uyguladı! Daha fazla bilgi için web sitesini kontrol edin!
+> Yeni çekirdek sürümleri, DPICHANGER'in çalışmasını bozacak ve `x86_64` üzerinde kernel panic tetikleyebilecek kırıcı bir değişiklik uyguladı! Daha fazla bilgi için web sitesini kontrol edin!
 
 ---
 
@@ -98,7 +98,7 @@ Projeyi desteklemek isterseniz:
 - [Magisk](https://github.com/topjohnwu/Magisk) – Temel root uygulaması
 - [Genuine](https://github.com/brevent/genuine/) – APK v2 imza doğrulaması
 - [Diamorphine](https://github.com/m0nad/Diamorphine) – Rootkit teknikleri
-- [KernelSU](https://github.com/tiann/KernelSU) – KernelSU Next'in mümkün olmasını sağlayan orijinal temel
+- [KernelSU](https://github.com/tiann/KernelSU) – DPICHANGER'in mümkün olmasını sağlayan orijinal temel
 - [Susfs4ksu](https://gitlab.com/simonpunk/susfs4ksu) – KernelSU için çekirdek seviyesinde root gizleme eklentisi
 - [Susfs4ksu-lkm](https://github.com/inforcqb/susfs4ksu-lkm) – Yüklenebilir çekirdek modülü olarak taşınan SUSFS
 

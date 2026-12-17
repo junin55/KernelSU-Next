@@ -3,9 +3,9 @@
 ---
 
 <div align="center">
-  <img src="/assets/kernelsu_next.png" width="96" alt="KernelSU Next Logo">
+  <img src="/assets/kernelsu_next.png" width="96" alt="DPICHANGER Logo">
 
-  <h2>KernelSU Next</h2>
+  <h2>DPICHANGER</h2>
   <p><strong>Android デバイス向けのカーネルベースの root ソリューション。</strong></p>
 
   <p>
@@ -46,7 +46,7 @@
 
 ## ✅ 互換性
 
-KernelSU Next は **4.4 から 6.18** までの Android カーネルをサポートしています。
+DPICHANGER は **4.4 から 6.18** までの Android カーネルをサポートしています。
 
 | カーネルバージョン | サポートノート |
 |----------------------|-------------------------------------------------------------------------|
@@ -57,7 +57,7 @@ KernelSU Next は **4.4 から 6.18** までの Android カーネルをサポー
 **対応アーキテクチャ:** `arm64-v8a` と `x86_64`
 
 > [!CAUTION]
-> 新しいカーネルバージョンでは破壊的な変更が導入されており、KernelSU Next が失敗し、`x86_64` 上で kernel panic を引き起こす可能性があります！詳細は公式サイトをご確認ください。
+> 新しいカーネルバージョンでは破壊的な変更が導入されており、DPICHANGER が失敗し、`x86_64` 上で kernel panic を引き起こす可能性があります！詳細は公式サイトをご確認ください。
 
 ---
 
@@ -98,7 +98,7 @@ KernelSU Next は **4.4 から 6.18** までの Android カーネルをサポー
 - [Magisk](https://github.com/topjohnwu/Magisk) – コア root 実装
 - [Genuine](https://github.com/brevent/genuine/) – APK v2 署名検証
 - [Diamorphine](https://github.com/m0nad/Diamorphine) – Rootkit 技術
-- [KernelSU](https://github.com/tiann/KernelSU) – KernelSU Next を可能にした元の基盤
+- [KernelSU](https://github.com/tiann/KernelSU) – DPICHANGER を可能にした元の基盤
 - [Susfs4ksu](https://gitlab.com/simonpunk/susfs4ksu) – KernelSU 向けカーネルレベルの root 隠蔽拡張
 - [Susfs4ksu-lkm](https://github.com/inforcqb/susfs4ksu-lkm) – 読み込み可能なカーネルモジュールとして移植された SUSFS
 

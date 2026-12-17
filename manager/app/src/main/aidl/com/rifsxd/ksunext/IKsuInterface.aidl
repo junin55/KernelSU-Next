@@ -1,5 +1,5 @@
 // IKsuInterface.aidl
-package com.rifsxd.ksunext;
+package com.dpichange.device;
 
 import android.content.pm.PackageInfo;
 import rikka.parcelablelist.ParcelableListSlice;

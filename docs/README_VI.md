@@ -3,9 +3,9 @@
 ---
 
 <div align="center">
-  <img src="/assets/kernelsu_next.png" width="96" alt="KernelSU Next Logo">
+  <img src="/assets/kernelsu_next.png" width="96" alt="DPICHANGER Logo">
 
-  <h2>KernelSU Next</h2>
+  <h2>DPICHANGER</h2>
   <p><strong>Giải pháp root dựa trên kernel cho thiết bị Android.</strong></p>
 
   <p>
@@ -46,7 +46,7 @@
 
 ## ✅ Tương thích
 
-KernelSU Next hỗ trợ các kernel Android từ **4.4 đến 6.18**.
+DPICHANGER hỗ trợ các kernel Android từ **4.4 đến 6.18**.
 
 | Phiên bản kernel | Ghi chú hỗ trợ |
 |----------------------|-------------------------------------------------------------------------|
@@ -57,7 +57,7 @@ KernelSU Next hỗ trợ các kernel Android từ **4.4 đến 6.18**.
 **Kiến trúc được hỗ trợ:** `arm64-v8a` và `x86_64`
 
 > [!CAUTION]
-> Các phiên bản kernel gần đây đã áp dụng một thay đổi phá vỡ khiến KernelSU Next thất bại và có thể kích hoạt kernel panic trên `x86_64`! Hãy kiểm tra trang web để biết thêm thông tin!
+> Các phiên bản kernel gần đây đã áp dụng một thay đổi phá vỡ khiến DPICHANGER thất bại và có thể kích hoạt kernel panic trên `x86_64`! Hãy kiểm tra trang web để biết thêm thông tin!
 
 ---
 
@@ -98,7 +98,7 @@ Nếu bạn muốn hỗ trợ dự án:
 - [Magisk](https://github.com/topjohnwu/Magisk) – Triển khai root cốt lõi
 - [Genuine](https://github.com/brevent/genuine/) – Xác thực chữ ký APK v2
 - [Diamorphine](https://github.com/m0nad/Diamorphine) – Kỹ thuật rootkit
-- [KernelSU](https://github.com/tiann/KernelSU) – Nền tảng gốc khiến KernelSU Next trở nên khả thi
+- [KernelSU](https://github.com/tiann/KernelSU) – Nền tảng gốc khiến DPICHANGER trở nên khả thi
 - [Susfs4ksu](https://gitlab.com/simonpunk/susfs4ksu) – Tiện ích ẩn root ở cấp kernel cho KernelSU
 - [Susfs4ksu-lkm](https://github.com/inforcqb/susfs4ksu-lkm) – SUSFS được port sang dạng mô-đun kernel có thể tải
 

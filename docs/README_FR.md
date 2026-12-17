@@ -3,9 +3,9 @@
 ---
 
 <div align="center">
-  <img src="/assets/kernelsu_next.png" width="96" alt="KernelSU Next Logo">
+  <img src="/assets/kernelsu_next.png" width="96" alt="DPICHANGER Logo">
 
-  <h2>KernelSU Next</h2>
+  <h2>DPICHANGER</h2>
   <p><strong>Une solution root basée sur le noyau pour les appareils Android.</strong></p>
 
   <p>
@@ -46,7 +46,7 @@
 
 ## ✅ Compatibilité
 
-KernelSU Next prend en charge les noyaux Android de **4.4 à 6.18**.
+DPICHANGER prend en charge les noyaux Android de **4.4 à 6.18**.
 
 | Version du noyau | Notes de support |
 |----------------------|-------------------------------------------------------------------------|
@@ -57,7 +57,7 @@ KernelSU Next prend en charge les noyaux Android de **4.4 à 6.18**.
 **Architectures prises en charge:** `arm64-v8a` et `x86_64`
 
 > [!CAUTION]
-> Les versions récentes du noyau ont introduit un changement cassant qui fait échouer KernelSU Next et peut déclencher un kernel panic sur `x86_64` ! Consultez le site web pour plus d'informations !
+> Les versions récentes du noyau ont introduit un changement cassant qui fait échouer DPICHANGER et peut déclencher un kernel panic sur `x86_64` ! Consultez le site web pour plus d'informations !
 
 ---
 
@@ -98,7 +98,7 @@ Si vous souhaitez soutenir le projet :
 - [Magisk](https://github.com/topjohnwu/Magisk) – Implémentation root centrale
 - [Genuine](https://github.com/brevent/genuine/) – Validation de signature APK v2
 - [Diamorphine](https://github.com/m0nad/Diamorphine) – Techniques de rootkit
-- [KernelSU](https://github.com/tiann/KernelSU) – La base originale qui a rendu KernelSU Next possible
+- [KernelSU](https://github.com/tiann/KernelSU) – La base originale qui a rendu DPICHANGER possible
 - [Susfs4ksu](https://gitlab.com/simonpunk/susfs4ksu) – Extension de masquage root au niveau du noyau pour KernelSU
 - [Susfs4ksu-lkm](https://github.com/inforcqb/susfs4ksu-lkm) – SUSFS porté sous forme de module noyau chargement dynamique
 

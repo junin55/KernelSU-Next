@@ -237,10 +237,10 @@
   <string name="manage_repositories">Gestionar repositorios</string>
   <string name="app_name">KernelSU-Next</string>
   <string name="require_kernel_version">La versión actual de KernelSU-Next %1$d es demasiado baja para que el administrador funcione correctamente. ¡Actualice a la versión %2$d o superior!</string>
-  <string name="profile_umount_modules_summary">Activar esta opción permitirá a KernelSU Next restaurar cualquier archivo modificado por los módulos para esta apliacion.</string>
-  <string name="settings_uninstall_temporary_message">Desinstalar temporalmente KernelSU Next, restaurar al estado original después del próximo reinicio.</string>
-  <string name="settings_uninstall_permanent_message">Desinstalar KernelSU Next (root y todos los módulos) de forma completa y permanente.</string>
-  <string name="settings_restore_stock_image_message">Restaurar la imagen de fábrica original (si existe una copia de seguridad), que suele utilizarse antes de una OTA; si necesita desinstalar KernelSU Next, utilice «Desinstalar permanentemente».</string>
+  <string name="profile_umount_modules_summary">Activar esta opción permitirá a DPICHANGER restaurar cualquier archivo modificado por los módulos para esta apliacion.</string>
+  <string name="settings_uninstall_temporary_message">Desinstalar temporalmente DPICHANGER, restaurar al estado original después del próximo reinicio.</string>
+  <string name="settings_uninstall_permanent_message">Desinstalar DPICHANGER (root y todos los módulos) de forma completa y permanente.</string>
+  <string name="settings_restore_stock_image_message">Restaurar la imagen de fábrica original (si existe una copia de seguridad), que suele utilizarse antes de una OTA; si necesita desinstalar DPICHANGER, utilice «Desinstalar permanentemente».</string>
   <string name="backup_success">Copia de seguridad completada con éxito</string>
   <string name="backup_failed">Copia de seguridad fallida</string>
   <string name="restore_success">Restauración completada exitosamente</string>

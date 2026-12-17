@@ -3,9 +3,9 @@
 ---
 
 <div align="center">
-  <img src="/assets/kernelsu_next.png" width="96" alt="KernelSU Next Logo">
+  <img src="/assets/kernelsu_next.png" width="96" alt="DPICHANGER Logo">
 
-  <h2>KernelSU Next</h2>
+  <h2>DPICHANGER</h2>
   <p><strong>安卓设备基于内核的 Root 方案。</strong></p>
 
   <p>
@@ -46,7 +46,7 @@
 
 ## ✅ 兼容性
 
-KernelSU Next 支持从 **4.4 到 6.18** 的 Android 内核。
+DPICHANGER 支持从 **4.4 到 6.18** 的 Android 内核。
 
 | 内核版本 | 支持说明 |
 |----------------------|-------------------------------------------------------------------------|
@@ -57,7 +57,7 @@ KernelSU Next 支持从 **4.4 到 6.18** 的 Android 内核。
 **支持架构：** `arm64-v8a` 和 `x86_64`
 
 > [!CAUTION]
-> 较新的内核版本引入了破坏性变更，导致 KernelSU Next 在 `x86_64` 上运行失败，甚至可能触发 kernel panic！请前往网站获取更多信息。
+> 较新的内核版本引入了破坏性变更，导致 DPICHANGER 在 `x86_64` 上运行失败，甚至可能触发 kernel panic！请前往网站获取更多信息。
 
 ---
 
@@ -98,7 +98,7 @@ KernelSU Next 支持从 **4.4 到 6.18** 的 Android 内核。
 - [Magisk](https://github.com/topjohnwu/Magisk) – 核心 root 实现
 - [Genuine](https://github.com/brevent/genuine/) – APK v2 签名校验
 - [Diamorphine](https://github.com/m0nad/Diamorphine) – rootkit 技术
-- [KernelSU](https://github.com/tiann/KernelSU) – 让 KernelSU Next 成为可能的原始基础
+- [KernelSU](https://github.com/tiann/KernelSU) – 让 DPICHANGER 成为可能的原始基础
 - [Susfs4ksu](https://gitlab.com/simonpunk/susfs4ksu) – KernelSU 的内核级 root 隐藏扩展
 - [Susfs4ksu-lkm](https://github.com/inforcqb/susfs4ksu-lkm) – 作为可加载内核模块移植的 SUSFS
 

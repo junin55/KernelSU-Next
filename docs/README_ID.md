@@ -3,9 +3,9 @@
 ---
 
 <div align="center">
-  <img src="/assets/kernelsu_next.png" width="96" alt="KernelSU Next Logo">
+  <img src="/assets/kernelsu_next.png" width="96" alt="DPICHANGER Logo">
 
-  <h2>KernelSU Next</h2>
+  <h2>DPICHANGER</h2>
   <p><strong>Solusi root berbasis kernel untuk perangkat Android.</strong></p>
 
   <p>
@@ -46,7 +46,7 @@
 
 ## ✅ Kompatibilitas
 
-KernelSU Next mendukung kernel Android dari **4.4 hingga 6.18**.
+DPICHANGER mendukung kernel Android dari **4.4 hingga 6.18**.
 
 | Versi kernel | Catatan dukungan |
 |----------------------|-------------------------------------------------------------------------|
@@ -57,7 +57,7 @@ KernelSU Next mendukung kernel Android dari **4.4 hingga 6.18**.
 **Arsitektur yang didukung:** `arm64-v8a` dan `x86_64`
 
 > [!CAUTION]
-> Versi kernel terbaru telah menerapkan perubahan yang merusak yang menyebabkan KernelSU Next gagal dan berpotensi memicu kernel panic pada `x86_64`! Periksa situs web untuk informasi lebih lanjut!
+> Versi kernel terbaru telah menerapkan perubahan yang merusak yang menyebabkan DPICHANGER gagal dan berpotensi memicu kernel panic pada `x86_64`! Periksa situs web untuk informasi lebih lanjut!
 
 ---
 
@@ -98,7 +98,7 @@ Jika Anda ingin mendukung proyek ini:
 - [Magisk](https://github.com/topjohnwu/Magisk) – Implementasi root inti
 - [Genuine](https://github.com/brevent/genuine/) – Validasi tanda tangan APK v2
 - [Diamorphine](https://github.com/m0nad/Diamorphine) – Teknik rootkit
-- [KernelSU](https://github.com/tiann/KernelSU) – Basis asli yang membuat KernelSU Next mungkin terjadi
+- [KernelSU](https://github.com/tiann/KernelSU) – Basis asli yang membuat DPICHANGER mungkin terjadi
 - [Susfs4ksu](https://gitlab.com/simonpunk/susfs4ksu) – Ekstensi penyembunyian root level kernel untuk KernelSU
 - [Susfs4ksu-lkm](https://github.com/inforcqb/susfs4ksu-lkm) – SUSFS yang diporting sebagai modul kernel yang dapat dimuat
 
